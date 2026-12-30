@@ -16,6 +16,6 @@ The preview lasts seven days from first launch. Purchases, license activation an
 
 ## Release files
 
-**[Lingome-Preview.zip](https://github.com/tillstriegel/Lingome-Releases/raw/b6b236d5d2fcece15124333fa5b7a5974b8b0838/Lingome-Preview.zip)** (44.7 MB) · [SHA-256 checksum](https://github.com/tillstriegel/Lingome-Releases/raw/b6b236d5d2fcece15124333fa5b7a5974b8b0838/Lingome-Preview.zip.sha256)
+**[Lingome-Preview.zip](https://github.com/tillstriegel/Lingome-Releases/releases/download/v0.9.1-preview.2/Lingome-Preview.zip)** (44.7 MB) · [SHA-256 checksum](https://github.com/tillstriegel/Lingome-Releases/releases/download/v0.9.1-preview.2/Lingome-Preview.zip.sha256)
 
 Use the links above or the [download guide](https://lingome.com/download). GitHub’s automatically generated “Source code” archives for this release contain only this repository’s documentation.
